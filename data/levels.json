@@ -1,286 +1,286 @@
 [
   {
     "ticker": "AAPL",
-    "spot": 354.05,
-    "timestamp": "2026-12-09",
+    "spot": 352.27,
+    "timestamp": "2026-12-10",
     "niveles": {
       "ceiling": 360.0,
       "mid_high": 353.75,
       "pivot": 347.5,
       "mid_low": 346.25,
       "floor": 345.0,
-      "oi_calls": 655238,
-      "oi_puts": 702353
+      "oi_calls": 685559,
+      "oi_puts": 722830
     },
     "pine_script": "//@version=5\nindicator(\"GEX Levels - AAPL\", overlay=true)\nhline(360.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(353.75, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(347.5,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(346.25,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(345.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "MSFT",
-    "spot": 476.88,
-    "timestamp": "2026-12-09",
+    "spot": 457.89,
+    "timestamp": "2026-12-10",
     "niveles": {
-      "ceiling": 477.5,
-      "mid_high": 477.5,
-      "pivot": 477.5,
-      "mid_low": 476.25,
-      "floor": 475.0,
-      "oi_calls": 836438,
-      "oi_puts": 314542
+      "ceiling": 472.5,
+      "mid_high": 470.0,
+      "pivot": 467.5,
+      "mid_low": 458.75,
+      "floor": 450.0,
+      "oi_calls": 880443,
+      "oi_puts": 315950
     },
-    "pine_script": "//@version=5\nindicator(\"GEX Levels - MSFT\", overlay=true)\nhline(477.5,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(477.5, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(477.5,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(476.25,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(475.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
+    "pine_script": "//@version=5\nindicator(\"GEX Levels - MSFT\", overlay=true)\nhline(472.5,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(470.0, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(467.5,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(458.75,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(450.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "NVDA",
-    "spot": 129.86,
-    "timestamp": "2026-12-09",
+    "spot": 132.82,
+    "timestamp": "2026-12-10",
     "niveles": {
-      "ceiling": 141.0,
-      "mid_high": 139.0,
+      "ceiling": 140.0,
+      "mid_high": 138.5,
       "pivot": 137.0,
       "mid_low": 128.5,
       "floor": 120.0,
-      "oi_calls": 2779273,
-      "oi_puts": 2091245
+      "oi_calls": 2860016,
+      "oi_puts": 2142541
     },
-    "pine_script": "//@version=5\nindicator(\"GEX Levels - NVDA\", overlay=true)\nhline(141.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(139.0, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(137.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(128.5,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(120.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
+    "pine_script": "//@version=5\nindicator(\"GEX Levels - NVDA\", overlay=true)\nhline(140.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(138.5, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(137.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(128.5,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(120.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "TSLA",
-    "spot": 364.7,
-    "timestamp": "2026-12-09",
+    "spot": 349.02,
+    "timestamp": "2026-12-10",
     "niveles": {
-      "ceiling": 390.0,
-      "mid_high": 388.75,
-      "pivot": 387.5,
-      "mid_low": 368.75,
-      "floor": 350.0,
-      "oi_calls": 699242,
-      "oi_puts": 711388
+      "ceiling": 357.5,
+      "mid_high": 350.0,
+      "pivot": 342.5,
+      "mid_low": 341.25,
+      "floor": 340.0,
+      "oi_calls": 720461,
+      "oi_puts": 722123
     },
-    "pine_script": "//@version=5\nindicator(\"GEX Levels - TSLA\", overlay=true)\nhline(390.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(388.75, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(387.5,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(368.75,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(350.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
+    "pine_script": "//@version=5\nindicator(\"GEX Levels - TSLA\", overlay=true)\nhline(357.5,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(350.0, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(342.5,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(341.25,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(340.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "AMZN",
-    "spot": 259.43,
-    "timestamp": "2026-12-09",
+    "spot": 257.55,
+    "timestamp": "2026-12-10",
     "niveles": {
       "ceiling": 260.0,
-      "mid_high": 251.25,
-      "pivot": 242.5,
-      "mid_low": 241.25,
+      "mid_high": 255.0,
+      "pivot": 250.0,
+      "mid_low": 245.0,
       "floor": 240.0,
-      "oi_calls": 612601,
-      "oi_puts": 430980
+      "oi_calls": 622122,
+      "oi_puts": 437600
     },
-    "pine_script": "//@version=5\nindicator(\"GEX Levels - AMZN\", overlay=true)\nhline(260.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(251.25, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(242.5,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(241.25,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(240.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
+    "pine_script": "//@version=5\nindicator(\"GEX Levels - AMZN\", overlay=true)\nhline(260.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(255.0, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(250.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(245.0,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(240.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "META",
-    "spot": 660.62,
-    "timestamp": "2026-12-09",
+    "spot": 651.17,
+    "timestamp": "2026-12-10",
     "niveles": {
       "ceiling": 680.0,
       "mid_high": 646.25,
       "pivot": 612.5,
       "mid_low": 606.25,
       "floor": 600.0,
-      "oi_calls": 467715,
-      "oi_puts": 227709
+      "oi_calls": 468787,
+      "oi_puts": 231359
     },
     "pine_script": "//@version=5\nindicator(\"GEX Levels - META\", overlay=true)\nhline(680.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(646.25, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(612.5,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(606.25,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(600.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "GOOGL",
-    "spot": 284.55,
-    "timestamp": "2026-12-09",
+    "spot": 282.54,
+    "timestamp": "2026-12-10",
     "niveles": {
       "ceiling": 300.0,
-      "mid_high": 295.0,
-      "pivot": 290.0,
-      "mid_low": 285.0,
+      "mid_high": 298.75,
+      "pivot": 297.5,
+      "mid_low": 288.75,
       "floor": 280.0,
-      "oi_calls": 492532,
-      "oi_puts": 283799
+      "oi_calls": 505099,
+      "oi_puts": 290680
     },
-    "pine_script": "//@version=5\nindicator(\"GEX Levels - GOOGL\", overlay=true)\nhline(300.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(295.0, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(290.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(285.0,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(280.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
+    "pine_script": "//@version=5\nindicator(\"GEX Levels - GOOGL\", overlay=true)\nhline(300.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(298.75, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(297.5,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(288.75,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(280.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "SOFI",
-    "spot": 13.08,
-    "timestamp": "2026-12-09",
+    "spot": 13.33,
+    "timestamp": "2026-12-10",
     "niveles": {
       "ceiling": 13.5,
       "mid_high": 13.25,
       "pivot": 13.0,
       "mid_low": 12.5,
       "floor": 12.0,
-      "oi_calls": 1305951,
-      "oi_puts": 491662
+      "oi_calls": 1339809,
+      "oi_puts": 495473
     },
     "pine_script": "//@version=5\nindicator(\"GEX Levels - SOFI\", overlay=true)\nhline(13.5,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(13.25, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(13.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(12.5,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(12.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "AMD",
-    "spot": 418.96,
-    "timestamp": "2026-12-09",
+    "spot": 437.85,
+    "timestamp": "2026-12-10",
     "niveles": {
-      "ceiling": 435.0,
-      "mid_high": 431.25,
-      "pivot": 427.5,
-      "mid_low": 413.75,
+      "ceiling": 475.0,
+      "mid_high": 453.75,
+      "pivot": 432.5,
+      "mid_low": 416.25,
       "floor": 400.0,
-      "oi_calls": 441911,
-      "oi_puts": 380240
+      "oi_calls": 772267,
+      "oi_puts": 750088
     },
-    "pine_script": "//@version=5\nindicator(\"GEX Levels - AMD\", overlay=true)\nhline(435.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(431.25, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(427.5,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(413.75,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(400.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
+    "pine_script": "//@version=5\nindicator(\"GEX Levels - AMD\", overlay=true)\nhline(475.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(453.75, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(432.5,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(416.25,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(400.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "NFLX",
-    "spot": 59.46,
-    "timestamp": "2026-12-09",
+    "spot": 59.94,
+    "timestamp": "2026-12-10",
     "niveles": {
       "ceiling": 61.0,
-      "mid_high": 60.0,
-      "pivot": 59.0,
-      "mid_low": 57.5,
+      "mid_high": 60.5,
+      "pivot": 60.0,
+      "mid_low": 58.0,
       "floor": 56.0,
-      "oi_calls": 1684218,
-      "oi_puts": 1288870
+      "oi_calls": 1701994,
+      "oi_puts": 1338021
     },
-    "pine_script": "//@version=5\nindicator(\"GEX Levels - NFLX\", overlay=true)\nhline(61.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(60.0, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(59.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(57.5,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(56.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
+    "pine_script": "//@version=5\nindicator(\"GEX Levels - NFLX\", overlay=true)\nhline(61.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(60.5, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(60.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(58.0,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(56.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "COIN",
-    "spot": 98.67,
-    "timestamp": "2026-12-09",
+    "spot": 107.39,
+    "timestamp": "2026-12-10",
     "niveles": {
-      "ceiling": 99.0,
-      "mid_high": 95.5,
-      "pivot": 92.0,
-      "mid_low": 91.0,
-      "floor": 90.0,
-      "oi_calls": 425934,
-      "oi_puts": 264681
+      "ceiling": 108.0,
+      "mid_high": 105.5,
+      "pivot": 103.0,
+      "mid_low": 102.0,
+      "floor": 101.0,
+      "oi_calls": 429154,
+      "oi_puts": 262592
     },
-    "pine_script": "//@version=5\nindicator(\"GEX Levels - COIN\", overlay=true)\nhline(99.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(95.5, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(92.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(91.0,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(90.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
+    "pine_script": "//@version=5\nindicator(\"GEX Levels - COIN\", overlay=true)\nhline(108.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(105.5, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(103.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(102.0,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(101.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "PLTR",
-    "spot": 184.42,
-    "timestamp": "2026-12-09",
+    "spot": 188.41,
+    "timestamp": "2026-12-10",
     "niveles": {
-      "ceiling": 185.0,
-      "mid_high": 173.75,
-      "pivot": 162.5,
-      "mid_low": 161.25,
-      "floor": 160.0,
-      "oi_calls": 817731,
-      "oi_puts": 798369
+      "ceiling": 190.0,
+      "mid_high": 183.75,
+      "pivot": 177.5,
+      "mid_low": 177.5,
+      "floor": 177.5,
+      "oi_calls": 824816,
+      "oi_puts": 807115
     },
-    "pine_script": "//@version=5\nindicator(\"GEX Levels - PLTR\", overlay=true)\nhline(185.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(173.75, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(162.5,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(161.25,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(160.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
+    "pine_script": "//@version=5\nindicator(\"GEX Levels - PLTR\", overlay=true)\nhline(190.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(183.75, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(177.5,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(177.5,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(177.5,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "MSTR",
-    "spot": 64.4,
-    "timestamp": "2026-12-09",
+    "spot": 70.1,
+    "timestamp": "2026-12-10",
     "niveles": {
-      "ceiling": 69.0,
-      "mid_high": 68.0,
-      "pivot": 67.0,
-      "mid_low": 63.5,
+      "ceiling": 74.0,
+      "mid_high": 73.0,
+      "pivot": 72.0,
+      "mid_low": 66.0,
       "floor": 60.0,
-      "oi_calls": 1113201,
-      "oi_puts": 870952
+      "oi_calls": 1134157,
+      "oi_puts": 891118
     },
-    "pine_script": "//@version=5\nindicator(\"GEX Levels - MSTR\", overlay=true)\nhline(69.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(68.0, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(67.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(63.5,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(60.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
+    "pine_script": "//@version=5\nindicator(\"GEX Levels - MSTR\", overlay=true)\nhline(74.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(73.0, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(72.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(66.0,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(60.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "HOOD",
-    "spot": 69.38,
-    "timestamp": "2026-12-09",
+    "spot": 74.35,
+    "timestamp": "2026-12-10",
     "niveles": {
-      "ceiling": 72.0,
-      "mid_high": 71.5,
-      "pivot": 71.0,
-      "mid_low": 68.0,
+      "ceiling": 75.0,
+      "mid_high": 70.5,
+      "pivot": 66.0,
+      "mid_low": 65.5,
       "floor": 65.0,
-      "oi_calls": 617649,
-      "oi_puts": 386717
+      "oi_calls": 628172,
+      "oi_puts": 393588
     },
-    "pine_script": "//@version=5\nindicator(\"GEX Levels - HOOD\", overlay=true)\nhline(72.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(71.5, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(71.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(68.0,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(65.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
+    "pine_script": "//@version=5\nindicator(\"GEX Levels - HOOD\", overlay=true)\nhline(75.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(70.5, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(66.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(65.5,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(65.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "UBER",
-    "spot": 62.38,
-    "timestamp": "2026-12-09",
+    "spot": 61.57,
+    "timestamp": "2026-12-10",
     "niveles": {
-      "ceiling": 70.0,
-      "mid_high": 68.75,
-      "pivot": 67.5,
-      "mid_low": 63.75,
+      "ceiling": 64.0,
+      "mid_high": 63.5,
+      "pivot": 63.0,
+      "mid_low": 61.5,
       "floor": 60.0,
-      "oi_calls": 484504,
-      "oi_puts": 346204
+      "oi_calls": 501098,
+      "oi_puts": 349976
     },
-    "pine_script": "//@version=5\nindicator(\"GEX Levels - UBER\", overlay=true)\nhline(70.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(68.75, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(67.5,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(63.75,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(60.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
+    "pine_script": "//@version=5\nindicator(\"GEX Levels - UBER\", overlay=true)\nhline(64.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(63.5, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(63.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(61.5,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(60.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "SHOP",
-    "spot": 150.85,
-    "timestamp": "2026-12-09",
+    "spot": 154.08,
+    "timestamp": "2026-12-10",
     "niveles": {
       "ceiling": 160.0,
-      "mid_high": 146.0,
-      "pivot": 132.0,
-      "mid_low": 131.0,
-      "floor": 130.0,
-      "oi_calls": 141881,
-      "oi_puts": 169682
+      "mid_high": 150.5,
+      "pivot": 141.0,
+      "mid_low": 138.0,
+      "floor": 135.0,
+      "oi_calls": 144898,
+      "oi_puts": 170400
     },
-    "pine_script": "//@version=5\nindicator(\"GEX Levels - SHOP\", overlay=true)\nhline(160.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(146.0, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(132.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(131.0,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(130.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
+    "pine_script": "//@version=5\nindicator(\"GEX Levels - SHOP\", overlay=true)\nhline(160.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(150.5, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(141.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(138.0,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(135.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "RBLX",
-    "spot": 68.43,
-    "timestamp": "2026-12-09",
+    "spot": 70.04,
+    "timestamp": "2026-12-10",
     "niveles": {
-      "ceiling": 70.0,
-      "mid_high": 65.5,
-      "pivot": 61.0,
-      "mid_low": 61.0,
-      "floor": 61.0,
-      "oi_calls": 157398,
-      "oi_puts": 115377
+      "ceiling": 75.0,
+      "mid_high": 71.0,
+      "pivot": 67.0,
+      "mid_low": 66.5,
+      "floor": 66.0,
+      "oi_calls": 172342,
+      "oi_puts": 119167
     },
-    "pine_script": "//@version=5\nindicator(\"GEX Levels - RBLX\", overlay=true)\nhline(70.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(65.5, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(61.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(61.0,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(61.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
+    "pine_script": "//@version=5\nindicator(\"GEX Levels - RBLX\", overlay=true)\nhline(75.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(71.0, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(67.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(66.5,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(66.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "SNAP",
-    "spot": 5.31,
-    "timestamp": "2026-12-09",
+    "spot": 5.33,
+    "timestamp": "2026-12-10",
     "niveles": {
-      "ceiling": 6.0,
-      "mid_high": 5.5,
+      "ceiling": 5.5,
+      "mid_high": 5.25,
       "pivot": 5.0,
       "mid_low": 5.0,
       "floor": 5.0,
-      "oi_calls": 657418,
-      "oi_puts": 191533
+      "oi_calls": 663708,
+      "oi_puts": 192541
     },
-    "pine_script": "//@version=5\nindicator(\"GEX Levels - SNAP\", overlay=true)\nhline(6.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(5.5, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(5.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(5.0,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(5.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
+    "pine_script": "//@version=5\nindicator(\"GEX Levels - SNAP\", overlay=true)\nhline(5.5,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(5.25, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(5.0,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(5.0,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(5.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   },
   {
     "ticker": "BABA",
-    "spot": 86.95,
-    "timestamp": "2026-12-09",
+    "spot": 87.55,
+    "timestamp": "2026-12-10",
     "niveles": {
       "ceiling": 89.0,
       "mid_high": 88.25,
       "pivot": 87.5,
       "mid_low": 86.25,
       "floor": 85.0,
-      "oi_calls": 755979,
-      "oi_puts": 361147
+      "oi_calls": 762366,
+      "oi_puts": 365880
     },
     "pine_script": "//@version=5\nindicator(\"GEX Levels - BABA\", overlay=true)\nhline(89.0,  \"Ceiling\",  color.new(color.green,  0), linewidth=2)\nhline(88.25, \"Mid High\", color.new(color.yellow, 0), linewidth=1)\nhline(87.5,    \"Pivot\",    color.new(color.white,  0), linewidth=2)\nhline(86.25,  \"Mid Low\",  color.new(color.yellow, 0), linewidth=1)\nhline(85.0,    \"Floor\",    color.new(color.red,    0), linewidth=2)"
   }
